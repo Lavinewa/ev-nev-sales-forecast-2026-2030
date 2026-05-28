@@ -1,0 +1,11 @@
+year,nev_sales_mn,total_auto_sales_mn,stock_init_mn,nev_stock_mn,ceiling_ev,growth_macro,cycle_replace,rate_repurchase,rate_convert,factor_tech,rv_5year,index_infra,decay_subsidy,notes
+2016,0.507,28.03,194,1.09,0.55,0.13,7.8,0.55,0.035,1.00,0.22,0.08,0.10,"CAAM sales; historical parameters reconstructed from public market signals"
+2017,0.777,28.88,217,1.53,0.58,0.12,7.7,0.58,0.050,1.02,0.23,0.12,0.12,"CAAM sales; infrastructure index normalized to 2025 = 1.0"
+2018,1.256,28.08,240,2.61,0.62,0.11,7.6,0.60,0.075,1.04,0.24,0.17,0.18,"CAAM sales; subsidy decay is demand drag, not support level"
+2019,1.206,25.77,260,3.81,0.66,0.08,7.6,0.61,0.080,1.03,0.23,0.23,0.35,"CAAM sales; subsidy reductions and macro slowdown visible"
+2020,1.367,25.31,281,4.92,0.70,0.08,7.5,0.63,0.090,1.05,0.24,0.30,0.30,"CAAM sales; pandemic year"
+2021,3.521,26.28,302,7.84,0.74,0.075,7.2,0.70,0.150,1.12,0.27,0.42,0.25,"CAAM/MPS anchors; strong model cycle"
+2022,6.887,26.86,319,13.10,0.78,0.056,6.9,0.76,0.260,1.18,0.30,0.55,0.55,"CAAM sales; national purchase subsidy ended after 2022"
+2023,9.495,30.09,336,20.41,0.81,0.053,6.7,0.81,0.340,1.20,0.33,0.70,0.35,"CAAM sales; MPS NEV stock"
+2024,12.866,31.44,353,31.40,0.84,0.051,6.5,0.84,0.410,1.23,0.35,0.86,0.25,"CAAM sales; MPS NEV stock; purchase tax exemption continues"
+2025,16.490,34.43,366,43.97,0.85,0.037,6.3,0.87,0.470,1.26,0.37,1.00,0.20,"CAAM sales; MPS NEV stock; charging infrastructure normalized base"
