@@ -22,7 +22,7 @@
 
 ## 二、效果图
 
-![中美欧新能源汽车销量预测效果图](../assets/three_market_ev_forecast_visual.svg)
+![中美欧新能源汽车销量预测效果图](../assets/three_market_ev_forecast_visual_light.svg)
 
 ## 三、中国市场结论
 

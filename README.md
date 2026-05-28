@@ -4,7 +4,7 @@ This repository contains a compact machine-learning forecast for electric / new-
 
 The China model is based on feature engineering around market size, replacement pressure, technology pull, infrastructure, residual value, and policy drag. The US and Europe projections are scenario-transfer extensions anchored to 2025 public market data from IEA, ACEA, Cox Automotive / Kelley Blue Book, CAAM, and MPS.
 
-![EV / NEV forecast](assets/three_market_ev_forecast_visual.svg)
+![EV / NEV forecast](assets/three_market_ev_forecast_visual_light.svg)
 
 ## Key Results
 
@@ -19,6 +19,7 @@ The China model is based on feature engineering around market size, replacement 
 ```text
 .
 ├── assets/
+│   ├── three_market_ev_forecast_visual_light.svg
 │   ├── three_market_ev_forecast_visual.png
 │   └── three_market_ev_forecast_visual.svg
 ├── data/
